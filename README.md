@@ -67,7 +67,6 @@ I design and ship **AI-powered products**, not just prototypes — LLM agents, r
 | **[Nixosoft Platform](https://openc.hiradnikoo.com)** | A self-hosted application platform & web desktop — SSO, containerized apps, full Linux desktops in the browser. | Rust, Docker, nginx |
 | **WebStation** | Low-latency browser-delivered remote desktop over **WebRTC** with adaptive FEC & encoder bitrate control and a live Chromium UI. | C++, GStreamer, WebRTC |
 | **[CustomHLSStreamer](https://github.com/hiradnikoo/CustomHLSStreamer)** | Production Node.js service for customizable live **HLS** streams with real-time content updates. | Node.js, FFmpeg, ZeroMQ |
-| **[media-stream-orchestrator](https://github.com/hiradnikoo/media-stream-orchestrator)** | A headless, OBS-like library: multiple scenes, layered sources, and streaming — no UI. | Node.js, FFmpeg |
 | **[Nixosoft](https://nixosoft.com)** | My software studio — the umbrella for the products above. | — |
 
 > Much of my recent systems and engine work ships through private repos; the links above are the public-facing products. Happy to walk through architecture on request.
